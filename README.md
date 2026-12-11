@@ -4,7 +4,7 @@
 
 Code and derived data for the paper:
 
-> D. Katamba Mpoyi, C. Bagalwa Bienvenu, A. A. Nanha Djanan, K. Y'Ebondo Bovic, G. Pappalettera and C. Casavola, *Monotone estimation of milling tool wear with a hybrid wear-rate model and conformal prediction intervals*, submitted to Measurement Science and Technology.
+> D. Katamba Mpoyi, C. Bagalwa Bienvenu, K. Y'Ebondo Bovic, G. Pappalettera and C. Casavola, *Monotone estimation of milling tool wear with a hybrid wear-rate model and conformal prediction intervals*, submitted to Measurement Science and Technology.
 
 The repository reproduces every number, table and figure of the paper (except figure 2, a drawing of the workflow) from the public NASA Ames milling data set.
 
