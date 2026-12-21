@@ -3,10 +3,10 @@ message: "If you use this code, please cite the paper below."
 title: "Hybrid wear-rate model for monotone tool wear estimation: code and data"
 type: software
 license: MIT
-version: "1.0.0"
-doi: "10.5281/zenodo.24443410"
+version: "1.0.1"
+doi: "10.5281/zenodo.25507423"
 repository-code: "https://github.com/Katamba94/hwr-tool-wear"
-date-released: "2026-11-22"
+date-released: "2026-12-22"
 authors:
   - family-names: "Katamba Mpoyi"
     given-names: "Dany"
